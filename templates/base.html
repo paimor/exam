@@ -1,0 +1,30 @@
+{% load static %}
+<!doctype html>
+<html lang="ko">
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-tofit=no">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="{% static 'bootstrap.min.css' %}">
+    <!-- pybo CSS -->
+    <link rel="stylesheet" type="text/css" href="{% static 'style.css' %}">
+    <title>Hello, exam!</title>
+</head>
+<body>
+
+<!-- 네 비 게 이 션 바 -->
+{% include "navbar.html" %}
+
+<!-- 기 본 템 플 릿 안 에 삽 입 될 내 용 Start -->
+{% block content %}
+{% endblock %}
+<!-- 기 본 템 플 릿 안 에 삽 입 될 내 용 End -->
+<!-- Bootstrap JS -->
+<script src="{% static 'bootstrap.min.js' %}"></script>
+
+{% block script %}
+{% endblock %}
+
+</body>
+</html>
